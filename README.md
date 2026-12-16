@@ -30,7 +30,7 @@ Flutter · Dart · Riverpod · Firebase
 
 <p>
   <a href="https://play.google.com/store/apps/details?id=com.futurewatch.arrow_escape"><img alt="Get it on Google Play" src="https://img.shields.io/badge/Google%20Play-Get%20the%20app-414141?style=for-the-badge&logo=googleplay&logoColor=white" /></a>
-  <a href="https://fw-global-orpin.vercel.app/demos/directions/index.html"><img alt="Try the web demo" src="https://img.shields.io/badge/Web%20demo-Try%20it-111827?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://fw-global-orpin.vercel.app/demos/directions/index.html"><img alt="Open the live link" src="https://img.shields.io/badge/Live%20link-Open-111827?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 </p>
 
 On Google Play as **Directions: Arrow Escape Games**.
